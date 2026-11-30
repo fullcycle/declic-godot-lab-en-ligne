@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<title>GodotLab · GDScript réel</title>
+<style>html,body{margin:0;background:#101d2a;width:100%;height:100%;overflow:hidden}canvas{width:64px;height:64px;opacity:0;pointer-events:none}</style>
+<canvas id="canvas" width="64" height="64" tabindex="-1"></canvas>
+<script src="lab.js"></script>
+<script>
+const output = (...parts) => {
+  const line = parts.join(' ');
+  console.log(line.startsWith('__GODOTLAB__') ? line : '__GODOTLAB__' + line);
+};
+const engine = new Engine({
+  executable: 'lab',
+  mainPack: 'lab.pck',
+  canvas: document.getElementById('canvas'),
+  args: [],
+  canvasResizePolicy: 0,
+  focusCanvas: false,
+  experimentalVK: false,
+  onPrint: output,
+  onPrintError: (...parts) => output('Erreur : ' + parts.join(' '))
+});
+engine.startGame().catch(error => {
+  output('Impossible de démarrer le moteur : ' + error.message);
+  console.log('__GODOTLAB__DONE');
+});
+</script>
+</html>

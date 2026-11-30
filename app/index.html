@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="fr"><head><script src="garde-acces.js"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'">
+<title>Déclic Godot Lab — Mission Lucioles</title><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="declic.css"><link rel="stylesheet" href="content-guide.css"><meta name="theme-color" content="#285f72"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="mobile.css"></head>
+<body><a class="skip" href="#main">Aller au cours</a>
+<aside class="rail" aria-label="Parcours Godot">
+ <button class="brand" data-home aria-label="Déclic Godot Lab, accueil"><img src="assets/icon.svg" alt=""><span>Déclic<small>Godot Lab</small></span></button>
+ <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Une notion, un chapitre…" aria-label="Rechercher dans tout le cours"></label>
+ <nav class="main-nav" aria-label="Navigation principale"><button data-view="home">Accueil et parcours</button><button data-view="projects">Les vrais projets Godot</button><button data-view="code-lab">Coder en GDScript</button><button data-view="glossary">Lexique et cartes mémoire</button></nav>
+ <div id="chapter-nav"></div>
+ <footer class="rail-foot"><label><input type="checkbox" id="motion"> Réduire les animations</label><p>Godot 4.7 standard<br>Sur cet appareil, même hors ligne.</p><button id="reset">Effacer mes essais</button></footer>
+</aside>
+<div class="workspace"><header class="top"><button class="mobile-menu" aria-label="Afficher les chapitres">☰ Chapitres</button><div id="breadcrumb">Bienvenue</div><button id="mode-button">Choisir un mode</button><button id="help-button">Aide</button><div class="top-progress"><span id="progress-label">0 / 30</span><progress id="progress" max="30" value="0" aria-label="Chapitres suivis"></progress></div></header><main id="main" tabindex="-1"></main><div id="toast" role="status" aria-live="polite"></div></div>
+<dialog id="zoom"><button class="close" aria-label="Fermer la capture agrandie">×</button><img alt=""><p></p></dialog>
+<dialog id="dialog"><button class="close" data-close aria-label="Fermer">×</button><div id="dialog-body"></div></dialog>
+<script src="data/chapters-a.js"></script><script src="data/chapters-b.js"></script><script src="data/captures.js"></script><script src="data/content-guide.js"></script><script src="content-renderer.js"></script><script src="visuals.js"></script><script src="draft-store.js"></script><script src="code-lab.js"></script><script src="declic-app.js"></script>
+<script src="mobile.js"></script></body></html>
