@@ -1,5 +1,5 @@
 {
-  "version": "declic-godot-17e8a70738cbfac2-en-ligne",
+  "version": "declic-godot-25bd533cff9e52f3-en-ligne",
   "assets": [
     "garde-acces.js",
     "assets/captures/editeur-animation.png",
@@ -68,6 +68,8 @@
     "runtime/wasm-parts.json",
     "runtime/worker.js",
     "styles.css",
+    "touch-motion.css",
+    "touch-motion.js",
     "visuals.js"
   ]
 }
